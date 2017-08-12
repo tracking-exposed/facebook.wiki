@@ -12,7 +12,9 @@ This project will not help any communication which can be racists, discriminator
 
 ## Writers, Illustrators, Data scientists
 
+Personalization algorithm has a tangible impact on our digital and physical life. But their actions could look quite abstract. tracking-exposed want to make it practical, and your ability as a storyteller, graphic designer or video maker can fit this gap. 
 
+If specific for the context you lives, or generic for the Internet theorist, your contribution can be published on the [fbtrex website](https://facebook.tracking.exposed), or in the [medium page of tr-ex](https://medium.com/@trackingexposed).
 
 ## Developer
 
