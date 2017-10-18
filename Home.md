@@ -6,7 +6,7 @@ volunteers are the best resource this project could have. If you understood the 
 
 ### Collaboration limit
 
-This project will not help any communication which can be racists, discriminatory, sexist or offensive toward the weak. Don't expect support from this team if you use the technopolitical conflict we are addressing to embellish a populist, pseudo-fascist propaganda; Do not expect to use the fbtrex infrastructure to investigate and follow **persons**. It is not intended for it, and the data released are protected as explained in the privacy model.
+Do not expect to use the fbtrex infrastructure to investigate and follow **persons**. It is not intended for it, and the data released are protected as explained in the privacy model.
 
 # Do you still want to help?
 
