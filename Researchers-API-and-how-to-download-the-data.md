@@ -7,7 +7,7 @@ If you want to download your data, I suggest you'll mark your contribution as pa
 
 This is called GroupCodeName, you should share the same GroupCodeName among all the participant. If you are testing this feature alone, just don't share it.
 
-
+![On the browser extension you should write secret codename in the  "study group"](https://user-images.githubusercontent.com/89555/45584512-09fe3680-b8d5-11e8-8807-c7dbaa095ff4.png)
 
 # Privacy
 Note, these URLs are accessible to everybody which is participating to the research group. We built this feature to simplify the collaboration among researcher which are using multiple profiles to perform the algorithmic test. 
