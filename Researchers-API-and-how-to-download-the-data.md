@@ -3,23 +3,23 @@
 A researcher can be an individual or a group of individual. 
 
 # Browser configuration
-If you want to download your data, I suggest you'll mark your contribution as part of a research program. From the browser extension, click on the icon, mark your browser as "participate in a control group" and made up a sequence of characters only you can know.
+If you want to download your data, I suggest you mark your contribution as part of a research program. From the browser extension, click on the icon, mark your browser as "participate in a control group" and make up a sequence of characters only you can know.
 
-This is called GroupCodeName, you should share the same GroupCodeName among all the participant. If you are testing this feature alone, just don't share it.
+This is called GroupCodeName, you should share the same GroupCodeName among all the participant. If you are testing this feature all by yourself, just don't share the CodeName
 
 ![On the browser extension you should write secret codename in the  "study group"](https://user-images.githubusercontent.com/89555/45584512-09fe3680-b8d5-11e8-8807-c7dbaa095ff4.png)
 
 # Privacy
-Note, these URLs are accessible to everybody which is participating to the research group. We built this feature to simplify the collaboration among researcher which are using multiple profiles to perform the algorithmic test. 
+Note, these URLs are accessible to anyone participating to the research group. We built this feature to simplify the collaboration among researchers who are using multiple profiles to perform the algorithmic test. 
 
 If you are using real people profiles to do this, inform them about this functionality. 
 
 
 # Download the data
 
-The collected data is the recording of the timeline appearing in a user's timeline.
+The data collected is described in our [privacy assessment](https://facebook.tracking.exposed/privacy-statement). It records the public post appearing on your timeline.
 
-You need to know the GroupCodeName to download the data in JSON format. With that, you can access two special URL. 
+You need to know the GroupCodeName to download the data in JSON format. With that, you can access two special URLs. 
 
 ## Statistics
 
