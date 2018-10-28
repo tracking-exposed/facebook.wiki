@@ -10,7 +10,7 @@ This is called GroupCodeName, you should share the same GroupCodeName among all 
 ![On the browser extension you should write secret codename in the  "study group"](https://user-images.githubusercontent.com/89555/45584512-09fe3680-b8d5-11e8-8807-c7dbaa095ff4.png)
 
 # Privacy
-Note, these URLs are accessible to anyone participating to the research group. We built this feature to simplify the collaboration among researchers who are using multiple profiles to perform the algorithmic test. 
+Note, these URLs are accessible to anyone participating in the research group. We built this feature to simplify the collaboration among researchers who are using multiple profiles to perform the algorithmic test. 
 
 If you are using real people profiles to do this, inform them about this functionality. 
 
@@ -23,9 +23,9 @@ You need to know the GroupCodeName to download the data in JSON format. With tha
 
 ## Statistics
 
-Statistics are useful to understand how the collection is doing. How much evidence (or impressions) have been collected, and the sources present in their timelines, and few other stats. In the next months, this should be a researcher dashboard on the website.
+Statistics are useful to understand how the collection is doing. How much evidence (or impressions) have been collected, and the sources present in their timelines, and a few other stats. In the next months, this should be a researcher dashboard on the website.
 
-https://facebook.tracking.exposed/api/v1/research/data/I:$GroupCodeName
+https://facebook.tracking.exposed/api/v1/research/stats/I:$GroupCodeName
 
 ## Data
 
