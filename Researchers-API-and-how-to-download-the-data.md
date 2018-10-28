@@ -1,6 +1,6 @@
 
 
-A researcher can be an individual or a group of individual. 
+A researcher can be an individual or a group of individual, who has installed the fbTREX browser extension (for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/facebook-tracking-exposed/), for [Chrome](https://chrome.google.com/webstore/detail/trackingexposed-investiga/fnknflppefckhjhecbfigfhlcbmcnmmi)).
 
 # Browser configuration
 If you want to download your data, I suggest you mark your contribution as part of a research program. From the browser extension, click on the icon, mark your browser as "participate in a control group" and make up a sequence of characters only you can know.
