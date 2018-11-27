@@ -1,4 +1,4 @@
-After two years of (beta phase)[https://facebook.tracking.exposed/beta] in this page we analyze the code line by line, to assess how to engineer the next rewriting of code. This page describes **what** the function does, and what **would** do in the future. 
+After two years of [beta phase](https://facebook.tracking.exposed/beta) in this page we analyze the code line by line, to assess how to engineer the next rewriting of code. This page describes **what** the function does, and what **would** do in the future. The code analyzed has been tagged as [last beta release](https://github.com/tracking-exposed/facebook/tree/last)
 
 `lib/accesslog.js`
 
@@ -10,7 +10,38 @@ After two years of (beta phase)[https://facebook.tracking.exposed/beta] in this 
 * we should use nginx logging system and ecosystem to offer us better analytics.
 * we should anonymize the log at nginx level  
 
-`lib/.js`
-`lib/.js`
+`lib/alarm.js`
+
+### what
+* this experiment was used to record application and system issues and to raise them to the admin attention
+
+### would (be replaced)
+* we should use https://www.npmjs.com/package/winston to manage log messages and to talk with ELK 
+
+`lib/analysis.js`
+
+This file includes **three discontinued functions** used to research some of the _realityCheck_ functionalities.
+
+### [estimateUserPresence] what
+* called by /api/v1/user/presence/$consideredPostsNumber/$userId/[d3|json]
+* discontinued because userId should not be used anymore in API call
+* the experience here should be throw away (`timelineToPresence` function is an awful hack of data manipulation. it spread timeline.startTime in chunks of 5 minutes, questions updated on #52)
+
+### [estimateUserPresence] would
+* be replaced with https://github.com/tracking-exposed/facebook/issues/52 
+
+### [absolutePostList] what
+* called by /api/v1/user/absolute/$consideredPostsNumber/$userId/[d3|json]
+* it is broken, the `postInAnalysis` core function reads on timeline when it should be htmls.
+
+### [absolutePostList] would
+* not work anymore, if the user is not providing a verified collection of 100% of the post from a specific page. This can't be addressed in the 1.0 MVP.
+
+### [feedDistortion] what
+* it is broken, the `postInAnalysis` core function reads on timeline when it should be htmls.
+
+### [feedDistortion] would
+* Nothing should be saved by this experiment, it was intended to show how the timeline is not chronological. This can be a nice visualization when the timeline gets re-play to the user but would be done visualization side.
+
 `lib/.js`
 `lib/.js
