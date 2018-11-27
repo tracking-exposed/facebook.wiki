@@ -43,5 +43,17 @@ This file includes **three discontinued functions** used to research some of the
 ### [feedDistortion] would
 * Nothing should be saved by this experiment, it was intended to show how the timeline is not chronological. This can be a nice visualization when the timeline gets re-play to the user but would be done visualization side.
 
-`lib/.js`
-`lib/.js
+`lib/c3convertors.js`
+
+This file contains helper to convert the list of JSON objects in the data format readable by c3. These functions could be implemented on the client side.
+
+### what
+* three different functions heavily tuned around https://c3js.org/ format
+
+### would
+* experiments c3 updating mechanism, experiment how it scales on mobile and desktop
+* express more clear research question and exploration methods around the graphs
+* find how to save the generated SVG on a file
+* extend the client-side functions in `sections/webscripts/stats.js`
+
+``
