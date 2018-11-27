@@ -56,4 +56,37 @@ This file contains helper to convert the list of JSON objects in the data format
 * find how to save the generated SVG on a file
 * extend the client-side functions in `sections/webscripts/stats.js`
 
-``
+`lib/htmlunit.js`
+
+### what
+* a call to retrived a post unit (html and metadata) used in the revision page. 
+* the revision page should be improved as UX, but the concept of retrive the full content of a html.id if you know the ID should remain the same 
+
+### would
+* not change from the backend, only get updated with the new format. if HTML start to be stored outside of the DB, this would be a CPU intensive operation which retrieve the snippet. If the HTML is compressed, here get decompressed (if is not transparently handled by the DB)
+
+`lib/integration.js`
+
+### what
+* this API has been implemented to export only the snippet of text to this experimental base of code: []()
+
+
+`lib/mongo.js`
+`lib/onboarding.js`
+`lib/opendata.js`
+`lib/params.js`
+`lib/parser.js`
+`lib/performa.js`
+`lib/personal.js`
+`lib/realitymeter.js`
+`lib/reducer1.js`
+`lib/research.js`
+`lib/saveCSV.js`
+`lib/selector.js`
+`lib/staticpages.js`
+`lib/stats.js`
+`lib/tagId.js`
+`lib/timeutils.js`
+`lib/utils.js`
+`lib/various.js`
+`lib/version1.js`
