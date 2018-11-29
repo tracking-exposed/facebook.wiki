@@ -73,26 +73,41 @@ This file contains helper to convert the list of JSON objects in the data format
 * this logic should be applied to do the semantic analysis
 
 ### would
+* this can be used again as the integration tool, but the difficulty is making the next experimental codebase working properly. This is an example of a reduction/anonymization API which extracts data. 
+* should be integrated in a wrapper able to seek the proper time window, instead of keeping cached the last returned.
 
 `lib/mongo.js`
 ### what
+* this is just a wrapped of mongodb using the bluebird promises, the abstraction are ok (they can be used also on postgreSQL, eventually), but the wrapper display some limit in managing the exception and retries.
+
 ### would
+* be refactored with a more coherent pattern
 
 `lib/onboarding.js`
 ### what
+* this library was supporting a dead functionality
 ### would
+* be removed
 
 `lib/opendata.js`
 ### what
+* `metaexp` is a function used during the community research. there is a quite flexible API which targets a specific campaign. This API might represent an excessive sharing functionality and should be discontinued ASAP.
+* `queryContent` instead let you query, by Id, a timeline, or an impression, or an html
+* `getNodeNumbers` a function to count the number of elements. 
 ### would
+*  `getNodeNumbers` should become part of a cached stats
 
 `lib/params.js`
 ### what
+* a small helper to pull argument as string or integer: should be used
 ### would
+* be effectively used
 
 `lib/parser.js`
 ### what
+* it is all the functionalities used by the beta-version chain of parsers
 ### would
+* 
 
 `lib/performa.js`
 ### what
