@@ -107,27 +107,48 @@ This file contains helper to convert the list of JSON objects in the data format
 ### what
 * it is all the functionalities used by the beta-version chain of parsers
 ### would
-* 
+* be removed, no code here deserve to be saved
 
 `lib/performa.js`
 ### what
+* was an experiment to measure performances of mongodb query
 ### would
+* use the proper mongodb function which logs the query which takes more than 100ms
+* use a proper method for node profiling
+* check this out https://github.com/uber-node/node-flame
 
 `lib/personal.js`
 ### what
+* A small part described here https://github.com/tracking-exposed/facebook/wiki/Personal-API-restrictions
+* two queries on htmls only with different timewindow (one hardcoded to 0, and the other lower from a specific time)
+* a complex function to convert in CSV (which includes impressions and htmls)
+* dietBaasic an html query with two grouping at API level
 ### would
+* be redesign using a proper wrapper to query data and transform them
 
 `lib/realitymeter.js`
 ### what
+* just picking some content from 'reality' table, which is a computed reduction after every hour
 ### would
+* be discontinued in the 1.0 MVP
 
 `lib/reducer1.js`
 ### what
+* a function created during the Italian 2018 analysis, it extracts content starting from timelines, to impressions, to html. this complexity is due to the poor database design, and the next version would replace this needs.
+* interesting keep in account the password protected and the campaign specifications
+* interesting keep the experience of timezone shifting
+* requirement have a parser which extracts groupName and pageName
+* it contains fb _reactions_ mapping, all these functions should be at acquisition time rather than extraction time.
 ### would
+* be removed entirely
 
 `lib/research.js`
 ### what
+* distinct is a function should be preserved for admin
+* the stats and data functions are pretty useful and documented here: https://github.com/tracking-exposed/facebook/wiki/Researchers-API-and-how-to-download-the-data
 ### would
+* be changed with the new metadata format, this is not efficient
+
 
 `lib/saveCSV.js`
 ### what
