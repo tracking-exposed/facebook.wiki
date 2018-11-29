@@ -49,6 +49,7 @@ This file contains helper to convert the list of JSON objects in the data format
 
 ### what
 * three different functions heavily tuned around https://c3js.org/ format
+* they are useful and can be reused
 
 ### would
 * experiments c3 updating mechanism, experiment how it scales on mobile and desktop
@@ -63,30 +64,89 @@ This file contains helper to convert the list of JSON objects in the data format
 * the revision page should be improved as UX, but the concept of retrive the full content of a html.id if you know the ID should remain the same 
 
 ### would
-* not change from the backend, only get updated with the new format. if HTML start to be stored outside of the DB, this would be a CPU intensive operation which retrieve the snippet. If the HTML is compressed, here get decompressed (if is not transparently handled by the DB)
+* not change from the backend, only get updated with the new format. if HTML start to be stored outside of the DB, this would be a CPU intensive operation which retrieves the snippet. If the HTML is compressed, here get decompressed (if this operation it is not transparently handled by the DB, which I heard is possible #93)
 
 `lib/integration.js`
-
 ### what
-* this API has been implemented to export only the snippet of text to this experimental base of code: []()
+* this API has been implemented to export only the snippet of text to this experimental base of code: [tracking-exposed](https://github.com/tracking-exposed/tracking-exposed)
+* this snipped extract an anonymized and reduce set of the posts (all the posts containing text)
+* this logic should be applied to do the semantic analysis
 
+### would
 
 `lib/mongo.js`
+### what
+### would
+
 `lib/onboarding.js`
+### what
+### would
+
 `lib/opendata.js`
+### what
+### would
+
 `lib/params.js`
+### what
+### would
+
 `lib/parser.js`
+### what
+### would
+
 `lib/performa.js`
+### what
+### would
+
 `lib/personal.js`
+### what
+### would
+
 `lib/realitymeter.js`
+### what
+### would
+
 `lib/reducer1.js`
+### what
+### would
+
 `lib/research.js`
+### what
+### would
+
 `lib/saveCSV.js`
+### what
+### would
+
 `lib/selector.js`
+### what
+### would
+
 `lib/staticpages.js`
+### what
+### would
+
 `lib/stats.js`
+### what
+### would
+
 `lib/tagId.js`
+### what
+### would
+
+
 `lib/timeutils.js`
+### what
+### would
+
 `lib/utils.js`
+### what
+### would
+
 `lib/various.js`
+### what
+### would
+
 `lib/version1.js`
+### what
+### would
