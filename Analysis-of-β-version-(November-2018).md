@@ -152,11 +152,17 @@ This file contains helper to convert the list of JSON objects in the data format
 
 `lib/saveCSV.js`
 ### what
+* mixing impressions and htmls, selecting the fields to be saved.
 ### would
+* we should let the field list be configurable from the user
 
 `lib/selector.js`
 ### what
+* it returns the current facebook selector, usable by the client
+* it returns the access token for the owner of the publicKey
 ### would
+* the selector component should remain the same
+* the authentication should be stronger
 
 `lib/staticpages.js`
 ### what
@@ -164,25 +170,32 @@ This file contains helper to convert the list of JSON objects in the data format
 
 `lib/stats.js`
 ### what
+* statistic on users usage, should be kept
+* statistic on the hourly activity reduction. We should rewrite this, keeping in mind the use cases of botrex, ELK, static pages on stats.
 ### would
+* getEngagemnt should be kept, the stats would change accordingly with the new reduction
 
 `lib/tagId.js`
 ### what
+* some code in common with research1.js, a reduction+aggregation of impression+html
 ### would
+* getTimeline function is used in lib/research.js should be merged in perspective of the new db format
 
 
 `lib/timeutils.js`
 ### what
-### would
+* high-level functions to create mongodb time window
 
-`lib/utils.js`
-### what
 ### would
+* be planned a robust pattern to build the mongodb queries (for example, "since now to 3 hours ago" should return the mongodb syntax { timeDate: { $ls: new Date(xxx), $gt: new Date(yyy) }} ), we would have many time dependent APIs 
 
-`lib/various.js`
+`lib/utils.js` and `lib/various.js`
 ### what
+* is a collection of libraries still useful in the system
 ### would
+* everything remains until is not obsolete
 
 `lib/version1.js`
 ### what
-### would
+* this is a technical file containins the list of implemented APIs, was part of the beta version pattern. There is no need in keeping this, at the moment.
+
